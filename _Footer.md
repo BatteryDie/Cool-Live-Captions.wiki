@@ -1,0 +1,1 @@
+Cool Live Captions is licensed under GPL-3.0 and includes third‑party open‑source software under other licenses. Please see `LICENSE` and `THIRD-PARTY-LICENSES` for details.
